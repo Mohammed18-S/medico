@@ -1,0 +1,9 @@
+spring:
+  datasource:
+    url: jdbc:mysql://localhost:3306/enquiry-managment
+    username: root
+    password: Anas@313
+
+  jpa:
+    hibernate:
+      ddl-auto: update
